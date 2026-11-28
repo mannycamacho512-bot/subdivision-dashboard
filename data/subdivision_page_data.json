@@ -1,7 +1,7 @@
 {
   "6 CREEKS": {
-    "homesAvailable": 95,
-    "minPrice": 349000,
+    "homesAvailable": 93,
+    "minPrice": 369900,
     "maxPrice": 1255000,
     "medianPrice": null
   },
@@ -92,7 +92,7 @@
   "CROSSWINDS": {
     "homesAvailable": 61,
     "minPrice": 285888,
-    "maxPrice": 577900,
+    "maxPrice": 574900,
     "medianPrice": null
   },
   "CYPRESS FOREST": {
@@ -102,9 +102,9 @@
     "medianPrice": null
   },
   "FOUR SEASONS FARM": {
-    "homesAvailable": 2,
+    "homesAvailable": 4,
     "minPrice": 255000,
-    "maxPrice": 269000,
+    "maxPrice": 345000,
     "medianPrice": null
   },
   "GRIST MILL HIGHLANDS": {
@@ -210,19 +210,19 @@
     "medianPrice": null
   },
   "PARKTON SQUARE": {
-    "homesAvailable": 8,
-    "minPrice": 285370,
+    "homesAvailable": 7,
+    "minPrice": 274990,
     "maxPrice": 379990,
     "medianPrice": null
   },
   "PLUM CREEK": {
-    "homesAvailable": 41,
+    "homesAvailable": 42,
     "minPrice": 219799,
     "maxPrice": 445000,
     "medianPrice": null
   },
   "POST OAK": {
-    "homesAvailable": 10,
+    "homesAvailable": 9,
     "minPrice": 234900,
     "maxPrice": 350000,
     "medianPrice": null
@@ -230,7 +230,7 @@
   "PRAIRIE ON THE CREEK": {
     "homesAvailable": 2,
     "minPrice": 225000,
-    "maxPrice": 269900,
+    "maxPrice": 245000,
     "medianPrice": null
   },
   "SAGE HOLLOW": {
@@ -246,14 +246,14 @@
     "medianPrice": null
   },
   "SOUTHLAKE RANCH": {
-    "homesAvailable": 3,
-    "minPrice": 95000,
+    "homesAvailable": 2,
+    "minPrice": 229500,
     "maxPrice": 335000,
     "medianPrice": null
   },
   "SPRING BRANCH": {
-    "homesAvailable": 4,
-    "minPrice": 235000,
+    "homesAvailable": 3,
+    "minPrice": 279900,
     "maxPrice": 370000,
     "medianPrice": null
   },
@@ -264,8 +264,8 @@
     "medianPrice": null
   },
   "STEEPLECHASE": {
-    "homesAvailable": 4,
-    "minPrice": 239900,
+    "homesAvailable": 5,
+    "minPrice": 229690,
     "maxPrice": 450000,
     "medianPrice": null
   },
@@ -276,7 +276,7 @@
     "medianPrice": null
   },
   "TALAVERA": {
-    "homesAvailable": 13,
+    "homesAvailable": 12,
     "minPrice": 247930,
     "maxPrice": 327900,
     "medianPrice": null
@@ -295,18 +295,18 @@
   },
   "TRAILS": {
     "homesAvailable": 1,
-    "minPrice": 350000,
-    "maxPrice": 350000,
+    "minPrice": 345000,
+    "maxPrice": 345000,
     "medianPrice": null
   },
   "WATERLEAF": {
-    "homesAvailable": 16,
+    "homesAvailable": 15,
     "minPrice": 215000,
     "maxPrice": 349900,
     "medianPrice": null
   },
   "WATERSTONE": {
-    "homesAvailable": 47,
+    "homesAvailable": 48,
     "minPrice": 179999,
     "maxPrice": 375000,
     "medianPrice": null
