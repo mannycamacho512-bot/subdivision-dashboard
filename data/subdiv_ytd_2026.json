@@ -409,11 +409,11 @@
   },
   {
     "Subdivision":"SPRING BRANCH",
-    "Sold_YTD":16,
-    "MedianSoldPrice_YTD":249500.0,
-    "MedianSoldDOM_YTD":11.5,
-    "MedianSoldToOrigPct_YTD":-0.0180732421,
-    "MedianSoldToOrigDollar_YTD":-4500.0
+    "Sold_YTD":17,
+    "MedianSoldPrice_YTD":249000.0,
+    "MedianSoldDOM_YTD":13.0,
+    "MedianSoldToOrigPct_YTD":-0.0212765957,
+    "MedianSoldToOrigDollar_YTD":-5000.0
   },
   {
     "Subdivision":"STAGECOACH",
