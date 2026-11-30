@@ -1,6 +1,6 @@
 {
   "6 CREEKS": {
-    "homesAvailable": 93,
+    "homesAvailable": 89,
     "minPrice": 369900,
     "maxPrice": 1255000,
     "medianPrice": null
@@ -24,8 +24,8 @@
     "medianPrice": null
   },
   "ANTHEM": {
-    "homesAvailable": 25,
-    "minPrice": 239990,
+    "homesAvailable": 24,
+    "minPrice": 279990,
     "maxPrice": 956317,
     "medianPrice": null
   },
@@ -66,7 +66,7 @@
     "medianPrice": null
   },
   "CASETTA RANCH": {
-    "homesAvailable": 11,
+    "homesAvailable": 10,
     "minPrice": 229990,
     "maxPrice": 339990,
     "medianPrice": null
@@ -78,8 +78,8 @@
     "medianPrice": null
   },
   "CREEKSIDE": {
-    "homesAvailable": 4,
-    "minPrice": 219500,
+    "homesAvailable": 3,
+    "minPrice": 249000,
     "maxPrice": 285000,
     "medianPrice": null
   },
@@ -90,9 +90,9 @@
     "medianPrice": null
   },
   "CROSSWINDS": {
-    "homesAvailable": 61,
+    "homesAvailable": 58,
     "minPrice": 285888,
-    "maxPrice": 574900,
+    "maxPrice": 557990,
     "medianPrice": null
   },
   "CYPRESS FOREST": {
@@ -138,7 +138,7 @@
     "medianPrice": null
   },
   "INDIAN PAINTBRUSH": {
-    "homesAvailable": 3,
+    "homesAvailable": 4,
     "minPrice": 250000,
     "maxPrice": 315000,
     "medianPrice": null
@@ -204,19 +204,19 @@
     "medianPrice": null
   },
   "PARAMOUNT": {
-    "homesAvailable": 28,
+    "homesAvailable": 27,
     "minPrice": 240000,
     "maxPrice": 540000,
     "medianPrice": null
   },
   "PARKTON SQUARE": {
-    "homesAvailable": 7,
+    "homesAvailable": 6,
     "minPrice": 274990,
     "maxPrice": 379990,
     "medianPrice": null
   },
   "PLUM CREEK": {
-    "homesAvailable": 42,
+    "homesAvailable": 41,
     "minPrice": 219799,
     "maxPrice": 445000,
     "medianPrice": null
@@ -264,19 +264,19 @@
     "medianPrice": null
   },
   "STEEPLECHASE": {
-    "homesAvailable": 5,
+    "homesAvailable": 6,
     "minPrice": 229690,
     "maxPrice": 450000,
     "medianPrice": null
   },
   "SUNSET HILLS": {
-    "homesAvailable": 3,
-    "minPrice": 284999,
+    "homesAvailable": 2,
+    "minPrice": 284998,
     "maxPrice": 349000,
     "medianPrice": null
   },
   "TALAVERA": {
-    "homesAvailable": 12,
+    "homesAvailable": 10,
     "minPrice": 247930,
     "maxPrice": 327900,
     "medianPrice": null
@@ -300,19 +300,19 @@
     "medianPrice": null
   },
   "WATERLEAF": {
-    "homesAvailable": 15,
-    "minPrice": 215000,
+    "homesAvailable": 14,
+    "minPrice": 224900,
     "maxPrice": 349900,
     "medianPrice": null
   },
   "WATERSTONE": {
-    "homesAvailable": 48,
+    "homesAvailable": 47,
     "minPrice": 179999,
     "maxPrice": 375000,
     "medianPrice": null
   },
   "WOODLANDS PARK": {
-    "homesAvailable": 7,
+    "homesAvailable": 8,
     "minPrice": 210000,
     "maxPrice": 330000,
     "medianPrice": null
