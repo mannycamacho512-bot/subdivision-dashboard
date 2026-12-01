@@ -1,6 +1,6 @@
 {
   "6 CREEKS": {
-    "homesAvailable": 89,
+    "homesAvailable": 84,
     "minPrice": 369900,
     "maxPrice": 1255000,
     "medianPrice": null
@@ -24,7 +24,7 @@
     "medianPrice": null
   },
   "ANTHEM": {
-    "homesAvailable": 24,
+    "homesAvailable": 23,
     "minPrice": 279990,
     "maxPrice": 956317,
     "medianPrice": null
@@ -60,7 +60,7 @@
     "medianPrice": null
   },
   "BUNTON CREEK": {
-    "homesAvailable": 12,
+    "homesAvailable": 13,
     "minPrice": 203900,
     "maxPrice": 335000,
     "medianPrice": null
@@ -79,7 +79,7 @@
   },
   "CREEKSIDE": {
     "homesAvailable": 3,
-    "minPrice": 249000,
+    "minPrice": 199000,
     "maxPrice": 285000,
     "medianPrice": null
   },
@@ -90,7 +90,7 @@
     "medianPrice": null
   },
   "CROSSWINDS": {
-    "homesAvailable": 58,
+    "homesAvailable": 56,
     "minPrice": 285888,
     "maxPrice": 557990,
     "medianPrice": null
@@ -114,9 +114,9 @@
     "medianPrice": null
   },
   "HARVEST CREEK": {
-    "homesAvailable": 8,
+    "homesAvailable": 7,
     "minPrice": 225000,
-    "maxPrice": 329900,
+    "maxPrice": 320000,
     "medianPrice": null
   },
   "HIDDEN OAKS SUB": {
@@ -138,7 +138,7 @@
     "medianPrice": null
   },
   "INDIAN PAINTBRUSH": {
-    "homesAvailable": 4,
+    "homesAvailable": 3,
     "minPrice": 250000,
     "maxPrice": 315000,
     "medianPrice": null
@@ -168,7 +168,7 @@
     "medianPrice": null
   },
   "MEADOWS AT KYLE": {
-    "homesAvailable": 6,
+    "homesAvailable": 7,
     "minPrice": 269900,
     "maxPrice": 335000,
     "medianPrice": null
@@ -186,8 +186,8 @@
     "medianPrice": null
   },
   "OPAL MEADOWS": {
-    "homesAvailable": 8,
-    "minPrice": 344990,
+    "homesAvailable": 7,
+    "minPrice": 354990,
     "maxPrice": 469990,
     "medianPrice": null
   },
@@ -204,7 +204,7 @@
     "medianPrice": null
   },
   "PARAMOUNT": {
-    "homesAvailable": 27,
+    "homesAvailable": 26,
     "minPrice": 240000,
     "maxPrice": 540000,
     "medianPrice": null
@@ -216,13 +216,13 @@
     "medianPrice": null
   },
   "PLUM CREEK": {
-    "homesAvailable": 41,
+    "homesAvailable": 39,
     "minPrice": 219799,
-    "maxPrice": 445000,
+    "maxPrice": 429000,
     "medianPrice": null
   },
   "POST OAK": {
-    "homesAvailable": 9,
+    "homesAvailable": 8,
     "minPrice": 234900,
     "maxPrice": 350000,
     "medianPrice": null
@@ -276,15 +276,15 @@
     "medianPrice": null
   },
   "TALAVERA": {
-    "homesAvailable": 10,
+    "homesAvailable": 9,
     "minPrice": 247930,
     "maxPrice": 327900,
     "medianPrice": null
   },
   "TELAVERA": {
     "homesAvailable": 1,
-    "minPrice": 296000,
-    "maxPrice": 296000,
+    "minPrice": 286900,
+    "maxPrice": 286900,
     "medianPrice": null
   },
   "THE TRAILS": {
@@ -300,13 +300,13 @@
     "medianPrice": null
   },
   "WATERLEAF": {
-    "homesAvailable": 14,
-    "minPrice": 224900,
+    "homesAvailable": 13,
+    "minPrice": 220000,
     "maxPrice": 349900,
     "medianPrice": null
   },
   "WATERSTONE": {
-    "homesAvailable": 47,
+    "homesAvailable": 48,
     "minPrice": 179999,
     "maxPrice": 375000,
     "medianPrice": null
