@@ -1,14 +1,8 @@
 {
   "6 CREEKS": {
-    "homesAvailable": 84,
+    "homesAvailable": 82,
     "minPrice": 369900,
     "maxPrice": 1255000,
-    "medianPrice": null
-  },
-  "A0220 Z HINTON SURV": {
-    "homesAvailable": 1,
-    "minPrice": 310000,
-    "maxPrice": 310000,
     "medianPrice": null
   },
   "ALBERT PACE": {
@@ -19,13 +13,13 @@
   },
   "AMBERWOOD": {
     "homesAvailable": 8,
-    "minPrice": 190000,
+    "minPrice": 175000,
     "maxPrice": 325000,
     "medianPrice": null
   },
   "ANTHEM": {
     "homesAvailable": 23,
-    "minPrice": 279990,
+    "minPrice": 287990,
     "maxPrice": 956317,
     "medianPrice": null
   },
@@ -43,14 +37,14 @@
   },
   "BRADFORD MEADOWS": {
     "homesAvailable": 1,
-    "minPrice": 339000,
-    "maxPrice": 339000,
+    "minPrice": 334000,
+    "maxPrice": 334000,
     "medianPrice": null
   },
   "BROOKS CROSSING": {
     "homesAvailable": 2,
-    "minPrice": 460000,
-    "maxPrice": 465000,
+    "minPrice": 459000,
+    "maxPrice": 460000,
     "medianPrice": null
   },
   "BROOKS RANCH": {
@@ -61,13 +55,13 @@
   },
   "BUNTON CREEK": {
     "homesAvailable": 13,
-    "minPrice": 203900,
+    "minPrice": 199900,
     "maxPrice": 335000,
     "medianPrice": null
   },
   "CASETTA RANCH": {
-    "homesAvailable": 10,
-    "minPrice": 229990,
+    "homesAvailable": 12,
+    "minPrice": 210000,
     "maxPrice": 339990,
     "medianPrice": null
   },
@@ -90,15 +84,15 @@
     "medianPrice": null
   },
   "CROSSWINDS": {
-    "homesAvailable": 56,
+    "homesAvailable": 59,
     "minPrice": 285888,
     "maxPrice": 557990,
     "medianPrice": null
   },
   "CYPRESS FOREST": {
     "homesAvailable": 8,
-    "minPrice": 299700,
-    "maxPrice": 489900,
+    "minPrice": 379500,
+    "maxPrice": 500000,
     "medianPrice": null
   },
   "FOUR SEASONS FARM": {
@@ -108,8 +102,8 @@
     "medianPrice": null
   },
   "GRIST MILL HIGHLANDS": {
-    "homesAvailable": 2,
-    "minPrice": 265000,
+    "homesAvailable": 1,
+    "minPrice": 309000,
     "maxPrice": 309000,
     "medianPrice": null
   },
@@ -121,8 +115,8 @@
   },
   "HIDDEN OAKS SUB": {
     "homesAvailable": 1,
-    "minPrice": 274900,
-    "maxPrice": 274900,
+    "minPrice": 264900,
+    "maxPrice": 264900,
     "medianPrice": null
   },
   "HIGH MEADOWS": {
@@ -150,7 +144,7 @@
     "medianPrice": null
   },
   "KENSINGTON TRAILS": {
-    "homesAvailable": 5,
+    "homesAvailable": 6,
     "minPrice": 245000,
     "maxPrice": 324800,
     "medianPrice": null
@@ -173,21 +167,15 @@
     "maxPrice": 335000,
     "medianPrice": null
   },
-  "MEADOWS OF KYLE": {
-    "homesAvailable": 1,
-    "minPrice": 315000,
-    "maxPrice": 315000,
-    "medianPrice": null
-  },
   "MILLCREEK": {
-    "homesAvailable": 3,
+    "homesAvailable": 2,
     "minPrice": 225000,
     "maxPrice": 315000,
     "medianPrice": null
   },
   "OPAL MEADOWS": {
     "homesAvailable": 7,
-    "minPrice": 354990,
+    "minPrice": 349990,
     "maxPrice": 469990,
     "medianPrice": null
   },
@@ -216,20 +204,20 @@
     "medianPrice": null
   },
   "PLUM CREEK": {
-    "homesAvailable": 39,
+    "homesAvailable": 38,
     "minPrice": 219799,
     "maxPrice": 429000,
     "medianPrice": null
   },
   "POST OAK": {
-    "homesAvailable": 8,
+    "homesAvailable": 9,
     "minPrice": 234900,
     "maxPrice": 350000,
     "medianPrice": null
   },
   "PRAIRIE ON THE CREEK": {
-    "homesAvailable": 2,
-    "minPrice": 225000,
+    "homesAvailable": 1,
+    "minPrice": 245000,
     "maxPrice": 245000,
     "medianPrice": null
   },
@@ -240,9 +228,9 @@
     "medianPrice": null
   },
   "SILVERADO AT PLUM CREEK": {
-    "homesAvailable": 3,
-    "minPrice": 238000,
-    "maxPrice": 375000,
+    "homesAvailable": 2,
+    "minPrice": 233000,
+    "maxPrice": 329900,
     "medianPrice": null
   },
   "SOUTHLAKE RANCH": {
@@ -264,19 +252,19 @@
     "medianPrice": null
   },
   "STEEPLECHASE": {
-    "homesAvailable": 6,
+    "homesAvailable": 7,
     "minPrice": 229690,
     "maxPrice": 450000,
     "medianPrice": null
   },
   "SUNSET HILLS": {
-    "homesAvailable": 2,
+    "homesAvailable": 3,
     "minPrice": 284998,
-    "maxPrice": 349000,
+    "maxPrice": 425000,
     "medianPrice": null
   },
   "TALAVERA": {
-    "homesAvailable": 9,
+    "homesAvailable": 8,
     "minPrice": 247930,
     "maxPrice": 327900,
     "medianPrice": null
@@ -300,39 +288,27 @@
     "medianPrice": null
   },
   "WATERLEAF": {
-    "homesAvailable": 13,
+    "homesAvailable": 12,
     "minPrice": 220000,
     "maxPrice": 349900,
     "medianPrice": null
   },
   "WATERSTONE": {
-    "homesAvailable": 48,
-    "minPrice": 179999,
+    "homesAvailable": 49,
+    "minPrice": 183999,
     "maxPrice": 375000,
     "medianPrice": null
   },
   "WOODLANDS PARK": {
-    "homesAvailable": 8,
+    "homesAvailable": 7,
     "minPrice": 210000,
     "maxPrice": 330000,
-    "medianPrice": null
-  },
-  "Z HINTON ABS": {
-    "homesAvailable": 1,
-    "minPrice": 925000,
-    "maxPrice": 925000,
     "medianPrice": null
   },
   "Z HINTON SURVEY": {
     "homesAvailable": 1,
     "minPrice": 895000,
     "maxPrice": 895000,
-    "medianPrice": null
-  },
-  "Z HINTON SURVEY ABS": {
-    "homesAvailable": 1,
-    "minPrice": 645000,
-    "maxPrice": 645000,
     "medianPrice": null
   }
 }
