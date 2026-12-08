@@ -1,11 +1,11 @@
 [
   {
     "Subdivision":"6 CREEKS",
-    "Sold_YTD":129,
-    "MedianSoldPrice_YTD":490476.0,
-    "MedianSoldDOM_YTD":122.0,
-    "MedianSoldToOrigPct_YTD":-0.1136363636,
-    "MedianSoldToOrigDollar_YTD":-64197.0
+    "Sold_YTD":132,
+    "MedianSoldPrice_YTD":497315.5,
+    "MedianSoldDOM_YTD":119.5,
+    "MedianSoldToOrigPct_YTD":-0.1133497525,
+    "MedianSoldToOrigDollar_YTD":-63619.0
   },
   {
     "Subdivision":"A0220 A0220 Z HINTON SURVEY",
@@ -105,11 +105,11 @@
   },
   {
     "Subdivision":"COOL SPRINGS",
-    "Sold_YTD":9,
+    "Sold_YTD":10,
     "MedianSoldPrice_YTD":290000.0,
     "MedianSoldDOM_YTD":36.0,
-    "MedianSoldToOrigPct_YTD":-0.0408163265,
-    "MedianSoldToOrigDollar_YTD":-15000.0
+    "MedianSoldToOrigPct_YTD":-0.0437726492,
+    "MedianSoldToOrigDollar_YTD":-17500.0
   },
   {
     "Subdivision":"CREEKSIDE",
@@ -129,19 +129,19 @@
   },
   {
     "Subdivision":"CROSSWINDS",
-    "Sold_YTD":81,
-    "MedianSoldPrice_YTD":350000.0,
+    "Sold_YTD":83,
+    "MedianSoldPrice_YTD":349999.0,
     "MedianSoldDOM_YTD":114.0,
     "MedianSoldToOrigPct_YTD":-0.1027711507,
     "MedianSoldToOrigDollar_YTD":-44000.0
   },
   {
     "Subdivision":"CYPRESS FOREST",
-    "Sold_YTD":5,
-    "MedianSoldPrice_YTD":470000.0,
-    "MedianSoldDOM_YTD":66.0,
-    "MedianSoldToOrigPct_YTD":-0.0611111111,
-    "MedianSoldToOrigDollar_YTD":-33000.0
+    "Sold_YTD":6,
+    "MedianSoldPrice_YTD":488500.0,
+    "MedianSoldDOM_YTD":58.5,
+    "MedianSoldToOrigPct_YTD":-0.0752710027,
+    "MedianSoldToOrigDollar_YTD":-43000.0
   },
   {
     "Subdivision":"D.A. YOUNG",
@@ -169,11 +169,11 @@
   },
   {
     "Subdivision":"FOUR SEASONS FARM",
-    "Sold_YTD":6,
-    "MedianSoldPrice_YTD":307500.0,
-    "MedianSoldDOM_YTD":30.0,
-    "MedianSoldToOrigPct_YTD":-0.0146821522,
-    "MedianSoldToOrigDollar_YTD":-4500.0
+    "Sold_YTD":7,
+    "MedianSoldPrice_YTD":297000.0,
+    "MedianSoldDOM_YTD":36.5,
+    "MedianSoldToOrigPct_YTD":-0.0262295082,
+    "MedianSoldToOrigDollar_YTD":-8000.0
   },
   {
     "Subdivision":"FOUR SEASONS FARM II",
@@ -289,11 +289,11 @@
   },
   {
     "Subdivision":"OPAL RANCH",
-    "Sold_YTD":12,
-    "MedianSoldPrice_YTD":352495.0,
-    "MedianSoldDOM_YTD":70.5,
-    "MedianSoldToOrigPct_YTD":-0.0392867475,
-    "MedianSoldToOrigDollar_YTD":-15000.0
+    "Sold_YTD":13,
+    "MedianSoldPrice_YTD":355000.0,
+    "MedianSoldDOM_YTD":92.0,
+    "MedianSoldToOrigPct_YTD":-0.05000125,
+    "MedianSoldToOrigDollar_YTD":-20000.0
   },
   {
     "Subdivision":"ORIGINAL TOWN KYLE",
@@ -345,11 +345,11 @@
   },
   {
     "Subdivision":"PLUM CREEK",
-    "Sold_YTD":159,
+    "Sold_YTD":163,
     "MedianSoldPrice_YTD":310000.0,
-    "MedianSoldDOM_YTD":42.0,
-    "MedianSoldToOrigPct_YTD":-0.055016973,
-    "MedianSoldToOrigDollar_YTD":-18990.0
+    "MedianSoldDOM_YTD":46.0,
+    "MedianSoldToOrigPct_YTD":-0.0569080133,
+    "MedianSoldToOrigDollar_YTD":-19000.0
   },
   {
     "Subdivision":"POST OAK",
@@ -377,11 +377,11 @@
   },
   {
     "Subdivision":"SAGE HOLLOW",
-    "Sold_YTD":16,
-    "MedianSoldPrice_YTD":334999.0,
-    "MedianSoldDOM_YTD":109.5,
-    "MedianSoldToOrigPct_YTD":-0.1132334267,
-    "MedianSoldToOrigDollar_YTD":-49279.5
+    "Sold_YTD":17,
+    "MedianSoldPrice_YTD":344999.0,
+    "MedianSoldDOM_YTD":94.0,
+    "MedianSoldToOrigPct_YTD":-0.1118832814,
+    "MedianSoldToOrigDollar_YTD":-45352.0
   },
   {
     "Subdivision":"SILVERADO AT PLUM CREEK",
@@ -497,11 +497,11 @@
   },
   {
     "Subdivision":"WATERSTONE",
-    "Sold_YTD":152,
+    "Sold_YTD":162,
     "MedianSoldPrice_YTD":298740.0,
     "MedianSoldDOM_YTD":47.0,
-    "MedianSoldToOrigPct_YTD":-0.0764429787,
-    "MedianSoldToOrigDollar_YTD":-25000.0
+    "MedianSoldToOrigPct_YTD":-0.0808937312,
+    "MedianSoldToOrigDollar_YTD":-25500.0
   },
   {
     "Subdivision":"WOODLANDS PARK",
