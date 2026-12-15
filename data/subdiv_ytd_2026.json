@@ -3,9 +3,9 @@
     "Subdivision":"6 CREEKS",
     "Sold_YTD":132,
     "MedianSoldPrice_YTD":497315.5,
-    "MedianSoldDOM_YTD":119.5,
-    "MedianSoldToOrigPct_YTD":-0.1133497525,
-    "MedianSoldToOrigDollar_YTD":-63619.0
+    "MedianSoldDOM_YTD":121.5,
+    "MedianSoldToOrigPct_YTD":-0.1144519443,
+    "MedianSoldToOrigDollar_YTD":-64339.0
   },
   {
     "Subdivision":"A0220 A0220 Z HINTON SURVEY",
@@ -25,11 +25,11 @@
   },
   {
     "Subdivision":"ANTHEM",
-    "Sold_YTD":76,
-    "MedianSoldPrice_YTD":373595.0,
-    "MedianSoldDOM_YTD":87.0,
-    "MedianSoldToOrigPct_YTD":-0.0617337092,
-    "MedianSoldToOrigDollar_YTD":-24995.0
+    "Sold_YTD":77,
+    "MedianSoldPrice_YTD":372200.0,
+    "MedianSoldDOM_YTD":89.0,
+    "MedianSoldToOrigPct_YTD":-0.0618214717,
+    "MedianSoldToOrigDollar_YTD":-25000.0
   },
   {
     "Subdivision":"ARROYO RANCH",
@@ -81,11 +81,11 @@
   },
   {
     "Subdivision":"BUNTON CREEK",
-    "Sold_YTD":28,
-    "MedianSoldPrice_YTD":267500.0,
-    "MedianSoldDOM_YTD":58.0,
-    "MedianSoldToOrigPct_YTD":-0.0599725795,
-    "MedianSoldToOrigDollar_YTD":-17700.0
+    "Sold_YTD":29,
+    "MedianSoldPrice_YTD":265000.0,
+    "MedianSoldDOM_YTD":57.0,
+    "MedianSoldToOrigPct_YTD":-0.0603213095,
+    "MedianSoldToOrigDollar_YTD":-18400.0
   },
   {
     "Subdivision":"CASETTA RANCH",
@@ -121,27 +121,27 @@
   },
   {
     "Subdivision":"CREEKSIDE VILLAGE",
-    "Sold_YTD":11,
-    "MedianSoldPrice_YTD":280300.0,
-    "MedianSoldDOM_YTD":72.0,
-    "MedianSoldToOrigPct_YTD":-0.0454545455,
-    "MedianSoldToOrigDollar_YTD":-13000.0
+    "Sold_YTD":12,
+    "MedianSoldPrice_YTD":279150.0,
+    "MedianSoldDOM_YTD":82.0,
+    "MedianSoldToOrigPct_YTD":-0.0578443296,
+    "MedianSoldToOrigDollar_YTD":-17000.0
   },
   {
     "Subdivision":"CROSSWINDS",
-    "Sold_YTD":83,
-    "MedianSoldPrice_YTD":349999.0,
-    "MedianSoldDOM_YTD":114.0,
-    "MedianSoldToOrigPct_YTD":-0.1027711507,
-    "MedianSoldToOrigDollar_YTD":-44000.0
+    "Sold_YTD":84,
+    "MedianSoldPrice_YTD":349949.5,
+    "MedianSoldDOM_YTD":111.5,
+    "MedianSoldToOrigPct_YTD":-0.1013855753,
+    "MedianSoldToOrigDollar_YTD":-41999.5
   },
   {
     "Subdivision":"CYPRESS FOREST",
-    "Sold_YTD":6,
-    "MedianSoldPrice_YTD":488500.0,
-    "MedianSoldDOM_YTD":58.5,
-    "MedianSoldToOrigPct_YTD":-0.0752710027,
-    "MedianSoldToOrigDollar_YTD":-43000.0
+    "Sold_YTD":7,
+    "MedianSoldPrice_YTD":485000.0,
+    "MedianSoldDOM_YTD":51.0,
+    "MedianSoldToOrigPct_YTD":-0.0611111111,
+    "MedianSoldToOrigDollar_YTD":-33000.0
   },
   {
     "Subdivision":"D.A. YOUNG",
@@ -201,11 +201,11 @@
   },
   {
     "Subdivision":"HIGH MEADOWS",
-    "Sold_YTD":4,
-    "MedianSoldPrice_YTD":372250.0,
-    "MedianSoldDOM_YTD":39.0,
-    "MedianSoldToOrigPct_YTD":-0.0137662689,
-    "MedianSoldToOrigDollar_YTD":-5200.0
+    "Sold_YTD":5,
+    "MedianSoldPrice_YTD":365000.0,
+    "MedianSoldDOM_YTD":44.5,
+    "MedianSoldToOrigPct_YTD":-0.0142857143,
+    "MedianSoldToOrigDollar_YTD":-5500.0
   },
   {
     "Subdivision":"HOMETOWN KYLE",
@@ -225,11 +225,11 @@
   },
   {
     "Subdivision":"INFINITY SQUARE",
-    "Sold_YTD":8,
-    "MedianSoldPrice_YTD":329205.0,
-    "MedianSoldDOM_YTD":200.5,
-    "MedianSoldToOrigPct_YTD":-0.1102639507,
-    "MedianSoldToOrigDollar_YTD":-41495.0
+    "Sold_YTD":9,
+    "MedianSoldPrice_YTD":326410.0,
+    "MedianSoldDOM_YTD":186.0,
+    "MedianSoldToOrigPct_YTD":-0.1058848443,
+    "MedianSoldToOrigDollar_YTD":-40000.0
   },
   {
     "Subdivision":"JOSE ADDITION",
@@ -353,11 +353,11 @@
   },
   {
     "Subdivision":"POST OAK",
-    "Sold_YTD":28,
-    "MedianSoldPrice_YTD":241800.0,
-    "MedianSoldDOM_YTD":37.5,
-    "MedianSoldToOrigPct_YTD":-0.0643048918,
-    "MedianSoldToOrigDollar_YTD":-16500.0
+    "Sold_YTD":29,
+    "MedianSoldPrice_YTD":240600.0,
+    "MedianSoldDOM_YTD":38.0,
+    "MedianSoldToOrigPct_YTD":-0.0716286515,
+    "MedianSoldToOrigDollar_YTD":-17900.0
   },
   {
     "Subdivision":"PRAIRIE ON THE CREEK",
@@ -497,18 +497,18 @@
   },
   {
     "Subdivision":"WATERSTONE",
-    "Sold_YTD":162,
-    "MedianSoldPrice_YTD":298740.0,
-    "MedianSoldDOM_YTD":47.0,
-    "MedianSoldToOrigPct_YTD":-0.0808937312,
-    "MedianSoldToOrigDollar_YTD":-25500.0
+    "Sold_YTD":164,
+    "MedianSoldPrice_YTD":296990.0,
+    "MedianSoldDOM_YTD":47.5,
+    "MedianSoldToOrigPct_YTD":-0.0837536711,
+    "MedianSoldToOrigDollar_YTD":-26300.0
   },
   {
     "Subdivision":"WOODLANDS PARK",
-    "Sold_YTD":12,
-    "MedianSoldPrice_YTD":268500.0,
-    "MedianSoldDOM_YTD":48.5,
-    "MedianSoldToOrigPct_YTD":-0.0354533862,
-    "MedianSoldToOrigDollar_YTD":-9700.0
+    "Sold_YTD":13,
+    "MedianSoldPrice_YTD":270000.0,
+    "MedianSoldDOM_YTD":39.0,
+    "MedianSoldToOrigPct_YTD":-0.0380622837,
+    "MedianSoldToOrigDollar_YTD":-9900.0
   }
 ]
