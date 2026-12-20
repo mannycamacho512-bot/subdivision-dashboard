@@ -1,11 +1,11 @@
 [
   {
     "Subdivision":"6 CREEKS",
-    "Sold_YTD":132,
-    "MedianSoldPrice_YTD":497315.5,
-    "MedianSoldDOM_YTD":121.5,
-    "MedianSoldToOrigPct_YTD":-0.1144519443,
-    "MedianSoldToOrigDollar_YTD":-64339.0
+    "Sold_YTD":135,
+    "MedianSoldPrice_YTD":495631.0,
+    "MedianSoldDOM_YTD":121.0,
+    "MedianSoldToOrigPct_YTD":-0.1130631414,
+    "MedianSoldToOrigDollar_YTD":-64197.0
   },
   {
     "Subdivision":"A0220 A0220 Z HINTON SURVEY",
@@ -17,11 +17,11 @@
   },
   {
     "Subdivision":"AMBERWOOD",
-    "Sold_YTD":8,
-    "MedianSoldPrice_YTD":287500.0,
-    "MedianSoldDOM_YTD":12.5,
-    "MedianSoldToOrigPct_YTD":-0.0267351348,
-    "MedianSoldToOrigDollar_YTD":-6950.0
+    "Sold_YTD":9,
+    "MedianSoldPrice_YTD":285000.0,
+    "MedianSoldDOM_YTD":17.0,
+    "MedianSoldToOrigPct_YTD":-0.0307692308,
+    "MedianSoldToOrigDollar_YTD":-8000.0
   },
   {
     "Subdivision":"ANTHEM",
@@ -33,11 +33,11 @@
   },
   {
     "Subdivision":"ARROYO RANCH",
-    "Sold_YTD":5,
-    "MedianSoldPrice_YTD":550000.0,
-    "MedianSoldDOM_YTD":25.0,
-    "MedianSoldToOrigPct_YTD":0.0,
-    "MedianSoldToOrigDollar_YTD":0.0
+    "Sold_YTD":6,
+    "MedianSoldPrice_YTD":557750.0,
+    "MedianSoldDOM_YTD":35.5,
+    "MedianSoldToOrigPct_YTD":-0.0199490662,
+    "MedianSoldToOrigDollar_YTD":-11750.0
   },
   {
     "Subdivision":"BLANCO RIVER CROSSING",
@@ -241,11 +241,11 @@
   },
   {
     "Subdivision":"KENSINGTON TRAILS",
-    "Sold_YTD":22,
+    "Sold_YTD":23,
     "MedianSoldPrice_YTD":270000.0,
-    "MedianSoldDOM_YTD":29.0,
-    "MedianSoldToOrigPct_YTD":-0.0219097673,
-    "MedianSoldToOrigDollar_YTD":-6499.5
+    "MedianSoldDOM_YTD":31.0,
+    "MedianSoldToOrigPct_YTD":-0.0234113712,
+    "MedianSoldToOrigDollar_YTD":-7000.0
   },
   {
     "Subdivision":"LIMESTONE CREEK SUB",
@@ -321,9 +321,9 @@
   },
   {
     "Subdivision":"PARAMOUNT",
-    "Sold_YTD":20,
+    "Sold_YTD":22,
     "MedianSoldPrice_YTD":330995.0,
-    "MedianSoldDOM_YTD":129.0,
+    "MedianSoldDOM_YTD":152.0,
     "MedianSoldToOrigPct_YTD":-0.0974723995,
     "MedianSoldToOrigDollar_YTD":-34445.0
   },
@@ -401,11 +401,11 @@
   },
   {
     "Subdivision":"SOUTHLAKE RANCH",
-    "Sold_YTD":6,
-    "MedianSoldPrice_YTD":234500.0,
-    "MedianSoldDOM_YTD":93.5,
-    "MedianSoldToOrigPct_YTD":-0.0971062672,
-    "MedianSoldToOrigDollar_YTD":-27995.0
+    "Sold_YTD":8,
+    "MedianSoldPrice_YTD":218000.0,
+    "MedianSoldDOM_YTD":85.0,
+    "MedianSoldToOrigPct_YTD":-0.0837524178,
+    "MedianSoldToOrigDollar_YTD":-21500.0
   },
   {
     "Subdivision":"SPRING BRANCH",
@@ -449,11 +449,11 @@
   },
   {
     "Subdivision":"SUNSET HILLS",
-    "Sold_YTD":5,
-    "MedianSoldPrice_YTD":395000.0,
-    "MedianSoldDOM_YTD":122.0,
-    "MedianSoldToOrigPct_YTD":-0.0481927711,
-    "MedianSoldToOrigDollar_YTD":-20000.0
+    "Sold_YTD":6,
+    "MedianSoldPrice_YTD":387500.0,
+    "MedianSoldDOM_YTD":81.5,
+    "MedianSoldToOrigPct_YTD":-0.0369903684,
+    "MedianSoldToOrigDollar_YTD":-14500.0
   },
   {
     "Subdivision":"TALAVERA",
@@ -481,11 +481,11 @@
   },
   {
     "Subdivision":"WATERLEAF",
-    "Sold_YTD":31,
-    "MedianSoldPrice_YTD":264900.0,
-    "MedianSoldDOM_YTD":64.0,
-    "MedianSoldToOrigPct_YTD":-0.0663554518,
-    "MedianSoldToOrigDollar_YTD":-19900.0
+    "Sold_YTD":32,
+    "MedianSoldPrice_YTD":264950.0,
+    "MedianSoldDOM_YTD":68.0,
+    "MedianSoldToOrigPct_YTD":-0.0688920116,
+    "MedianSoldToOrigDollar_YTD":-19950.0
   },
   {
     "Subdivision":"WATERMILL",
@@ -497,11 +497,11 @@
   },
   {
     "Subdivision":"WATERSTONE",
-    "Sold_YTD":164,
-    "MedianSoldPrice_YTD":296990.0,
-    "MedianSoldDOM_YTD":47.5,
-    "MedianSoldToOrigPct_YTD":-0.0837536711,
-    "MedianSoldToOrigDollar_YTD":-26300.0
+    "Sold_YTD":167,
+    "MedianSoldPrice_YTD":297990.0,
+    "MedianSoldDOM_YTD":48.0,
+    "MedianSoldToOrigPct_YTD":-0.0853379676,
+    "MedianSoldToOrigDollar_YTD":-26600.0
   },
   {
     "Subdivision":"WOODLANDS PARK",
